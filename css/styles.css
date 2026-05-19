@@ -1,0 +1,200 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #f5f5f5;
+    font-family: Arial, Helvetica, sans-serif;
+    color: #555555;
+}
+
+/* HEADER */
+
+.header-principal {
+    background-color: #333333;
+}
+
+.contenedor-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 15px 20px;
+}
+
+.titulo-principal a {
+    color: #FFFFFF;
+    text-decoration: none;
+}
+
+.nav-links {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+}
+
+.nav-btn {
+    background-color: #00b4d8;
+    color: #FFFFFF;
+    border: none;
+    padding: 8px 15px;
+    border-radius: 4px;
+    cursor: pointer;
+}
+
+/* MAIN */
+.contenedor-principal {
+    display: flex;
+    /* justify-content: center; */
+    /* para que .columna-derecha no se estire verticalmente */
+    align-items: flex-start;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 30px auto;
+    padding: 0 20px;
+}
+
+.columna-izquierda {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 2;
+}
+
+.columna-derecha {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    flex: 1;
+}
+
+.tarjeta-usuario, .tarjeta {
+    background-color: #FFFFFF;
+    border-radius: 8px;
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    overflow: hidden;
+}
+
+.tu-header {
+    background-color: #00b4d8;
+    height: 100px;
+}
+
+.tu-body {
+    padding: 0 30px 30px;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.tu-foto {
+    width: 150px;
+    height: 150px;
+    border-radius: 50%;
+    border: 4px solid #ffffff;
+    margin-top: -50px;
+}
+
+.tu-nombre {
+    font-size: 2rem;
+    font-weight: bold;
+}
+
+.tu-ubicacion {
+    font-size: 1.2rem;
+    font-weight: lighter;
+}
+
+.tu-btn {
+    color: #0073b1;
+    text-decoration: none;
+    
+}
+
+/* TARJETAS SECUNDARIAS */
+.tarjeta {
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+    
+}
+
+.titulo-seccion {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+}
+
+.fila-usuario-contenedor {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.fila-usuario {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.avatar {
+    width: 50px;
+    height: 50px;
+}
+
+.avatar-cuadrado {
+    border-radius: 10px;
+    border: 2px solid #00b4d8;
+}
+
+.avatar-redondo {
+    border-radius: 50%;
+    border: 1px solid #3a3a3a;
+}
+
+.nombre-usuario {
+    /* empuja el contenedor ".acciones" hacia la extrema derecha. crece y ocupa todo el espacio vacío que quede en la fila */
+    flex-grow: 1;
+}
+
+.acciones {
+    display: flex;
+    gap: 10px;
+}
+
+.btn-circulo {
+    width: 35px;
+    height: 35px;
+    border-radius: 50%;
+    border: 2px solid #dc3586;
+    background-color: transparent;
+    color: #dc3586;
+    cursor: pointer;
+}
+
+/*(Media Queries)*/
+@media (max-width: 768px) {
+    .contenedor-principal {
+        flex-direction: column;
+    }
+    .columna-izquierda, .columna-derecha {
+        width: 100%;
+    }
+    .contenedor-header {
+        flex-direction: column;
+        gap: 15px;
+    }
+    .nav-links {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}

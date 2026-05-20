@@ -118,7 +118,18 @@ body {
 .tu-btn {
     color: #0073b1;
     text-decoration: none;
-    
+    display: inline-flex;
+    align-items: center;
+    gap: 5px
+}
+
+.material-symbols-outlined {
+    font-size: 18px;
+    font-variation-settings:
+    'FILL' 1,
+    'wght' 400,
+    'GRAD' 0,
+    'opsz' 24
 }
 
 /* TARJETAS SECUNDARIAS */
